@@ -8,7 +8,7 @@
   
 [![Awesome](https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Awesome-Awesome)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/jc4xtF58Ve)
-[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Position-Management?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Position-Management/stargazers)
+[![GitHub_Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Position-Management?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Position-Management/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Position-Management?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Position-Management/network/members)
 [![GitHub Issues](https://img.shields.io/github/issues/ishandutta2007/Awesome-Position-Management?style=flat-square&logo=github)](https://github.com/ishandutta2007/Awesome-Position-Management/issues)
 [![GitHub License](https://img.shields.io/github/license/ishandutta2007/Awesome-Position-Management?style=flat-square)](https://github.com/ishandutta2007/Awesome-Position-Management/blob/main/LICENSE)
@@ -48,9 +48,9 @@ The **Human Capital Management (HCM)** market is estimated at **$25-30 billion g
 
 ## 🔓 Open-Source GitHub Projects
 
-*Sorted by GitHub stars (descending). Each badge links to the repo's stargazers page.*
+*Sorted by GitHub_Stars (descending). Each badge links to the repo's stargazers page.*
 
-| Project | ⭐ Stars | License | Position Management | Description |
+| Project | ⭐ GitHub_Stars | License | Position Management | Description |
 |---------|---------|---------|---------------------|-------------|
 | **[Frappe HR](https://github.com/frappe/hrms)** | [![Stars](https://img.shields.io/github/stars/frappe/hrms?style=social)](https://github.com/frappe/hrms/stargazers) | GPL-3.0 | ❌ No dedicated feature | Open-source HR & payroll platform with employee lifecycle, attendance, leave, expense claims, performance, and payroll. Integrated with ERPNext accounting. |
 | **[Ever Gauzy](https://github.com/ever-co/gauzy)** | [![Stars](https://img.shields.io/github/stars/ever-co/gauzy?style=social)](https://github.com/ever-co/gauzy/stargazers) | AGPL-3.0 | ❌ No dedicated feature | Full-spectrum business management platform unifying HR, ATS, employee contracts, time tracking, and project budgeting. |
@@ -80,7 +80,7 @@ The **Human Capital Management (HCM)** market is estimated at **$25-30 billion g
 
 1. **Fork** the repo
 2. **Add/edit entries** in `README.md` (follow existing table format)
-3. **Include**: name, link, 1–2 sentence description, SaaS vs open-source, pricing, free tier, stars (for OSS)
+3. **Include**: name, link, 1–2 sentence description, SaaS vs open-source, pricing, free tier, GitHub_Stars (for OSS)
 4. **Submit PR** with a short explanation
 
 ⭐ **Star the repo** if you find it useful!
